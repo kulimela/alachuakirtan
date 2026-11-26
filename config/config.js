@@ -8,6 +8,6 @@ var config = {
 		YOUTUBE: "https://www.youtube.com/embed/videoseries?list=PLaiGaaGnFr3VGG8doTLQLE1StbjHUkfn4",
 	},
 	IS_LIVE: false,
-	HAS_SCHEDULE: false,
+	HAS_SCHEDULE: true,
 	HAS_SUNDAY: true,
 };
