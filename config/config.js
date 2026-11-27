@@ -7,7 +7,7 @@ var config = {
 		YEAR: "2026",
 		YOUTUBE: "https://www.youtube.com/embed/videoseries?list=PLHW4KGVB0TBk",
 	},
-	IS_LIVE: false,
+	IS_LIVE: true,
 	HAS_SCHEDULE: true,
 	HAS_SUNDAY: true,
 };
